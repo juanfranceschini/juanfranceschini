@@ -17,7 +17,7 @@ Which hockey player is built like Lionel Messi? Compare 6,449 athletes across si
 **[Star Streaks](https://plot-recommendations.shinyapps.io/star-streaks/)** · [Code](https://github.com/juanfranceschini/podcast/tree/main/streaks)  
 Who starred in four movies in a row rated 7 or higher on IMDb? Raise the bar and see whose streak survives.
 
-**[Premier League Scorigami](https://github.com/juanfranceschini/podcast#premier-league-scorigami)** · [Code](https://github.com/juanfranceschini/podcast/tree/main/scorigami)  
+**[Premier League Scorigami](https://plot-recommendations.shinyapps.io/premier-league-scorigami/)** · [Code](https://github.com/juanfranceschini/podcast/tree/main/scorigami)  
 West Brom and Manchester United drew 5–5 in 2013. Which other scorelines have happened only once?
 
 **[Plot Twist](https://plot-recommendations.shinyapps.io/movie_reco/)** · [Early prototypes](https://github.com/juanfranceschini/Plot-Twist)  
